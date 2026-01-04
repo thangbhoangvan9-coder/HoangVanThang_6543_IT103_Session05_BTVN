@@ -1,0 +1,22 @@
+main{
+    background-color: #f4f4f9;
+}
+h2{
+    color:#1e90ff;
+    text-align: center;
+}
+p{
+    text-align: center;
+}
+.sever{
+    list-style-type: none;
+    padding-left: 0;
+}
+.sever li{
+    margin-bottom:10px;
+    font-size: 16px;
+}
+.old{
+    text-decoration: line-through;
+    color:#777;
+}

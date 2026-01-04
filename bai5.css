@@ -1,0 +1,50 @@
+.live{
+    text-align: center;
+    margin: 50px auto;
+}
+h2{
+    color:  #1e90ff;
+}
+label{
+    display: block;
+    text-align: left;
+}
+input[type="text"] {
+     border: 1px solid #1e90ff;
+}
+input[type="email"]{
+     border: 1px solid #1e90ff;
+}
+textarea{
+     border: 1px solid #1e90ff;
+}
+button{
+    background-color:  #00bfff;
+}
+.continue{
+    margin-bottom: 10px;
+    text-align: center;
+}
+label {
+    display: block;        
+    text-align: center;    
+}
+
+input {
+    width: 80%;
+    padding: 10px;
+    border: 2px solid #4da3ff;
+    border-radius: 4px;
+}
+input, textarea{
+    width: 80%;              
+    padding: 10px;
+    border: 1px solid #4da3ff;
+    border-radius: 3px;
+    display: block;
+    margin: 0 auto;   
+}
+button{
+    display: block;
+    margin: 15px auto;    
+}
